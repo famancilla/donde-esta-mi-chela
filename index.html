@@ -2,12 +2,13 @@
 <html lang="es">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f8f5ed"><meta name="description" content="Explora los puntos de venta de cerveza artesanal de la Región Metropolitana."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><title>¿Dónde está mi chela?</title>  <script type="module" crossorigin src="./assets/index-Ciu3JEZ8-originfix.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-zBWzQWsn.css">
+  <style>#mobileGeo[aria-pressed="true"]{background:var(--amber)!important;color:#282012!important;border-color:#bb8835!important;font-weight:750}</style>
 </head>
 <body><div id="mobileApp">
 <header class="mobile-header"><div class="brand-mark" aria-hidden="true">🍺</div><div><h1>¿Dónde está mi chela?</h1><p>Tu próxima chela, más cerca.</p></div><button id="mobileMoreTop" class="icon-button" type="button" aria-label="Más opciones">⋯</button></header>
 <div class="search-bar"><label class="sr-only" for="localQuery">Buscar local o cervecería</label><input id="localQuery" type="search" placeholder="Buscar local, comuna o cervecería"><button id="mobileFilters" type="button">Filtros</button></div>
 <div id="searchResultsSlot"></div>
-<div class="quick-bar"><button id="mobileGeo" type="button" class="primary">◎ Cerca de mí</button><button id="mobileOrigin" type="button">Elegir origen</button><button id="mobileRegion" type="button" aria-label="Ver toda la Región Metropolitana">Toda la RM</button></div>
+<div class="quick-bar"><button id="mobileGeo" type="button" aria-pressed="false">◎ Cerca de mí</button><button id="mobileOrigin" type="button">Elegir origen</button><button id="mobileRegion" type="button" aria-label="Ver toda la Región Metropolitana">Toda la RM</button></div>
 <main class="map-stage"><div id="map" aria-label="Mapa de establecimientos"></div><div class="map-caption" id="visibleCount" aria-live="polite"></div><button id="baseMap" type="button" class="map-base">Mapa satelital</button></main>
 <section class="mobile-sheet" id="mobileSheet" aria-label="Opciones y resultados. Desliza la cabecera hacia arriba o abajo.">
 <button id="sheetToggle" type="button" aria-expanded="false" aria-controls="sheetBody"><span class="handle" aria-hidden="true"></span><span id="sheetTitle">Explora el mapa</span><span id="sheetArrow" aria-hidden="true">⌃</span></button>
