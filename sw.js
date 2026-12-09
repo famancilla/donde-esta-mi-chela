@@ -1,6 +1,6 @@
 // Only the generic offline notice is stored. No app data, routes, addresses or API responses.
 const PREFIX='chela-offline:'+self.registration.scope+':';
-const CACHE=PREFIX+'v32';
+const CACHE=PREFIX+'v34';
 const OFFLINE=new URL('offline.html',self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.add(OFFLINE))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
